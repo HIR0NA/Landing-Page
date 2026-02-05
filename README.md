@@ -1,4 +1,4 @@
-# Landing-Page
+<img width="1916" height="985" alt="image" src="https://github.com/user-attachments/assets/480e0ef6-a6a2-479f-9f39-e4144ddcd4f3" /><img width="1916" height="985" alt="image" src="https://github.com/user-attachments/assets/480e0ef6-a6a2-479f-9f39-e4144ddcd4f3" /># Landing-Page
 A responsive product landing page featuring 100% AI-generated visual assets. Demonstrating the integration of Generative AI in modern web development." (แลนดิ้งเพจแบบ Responsive ที่ใช้รูปภาพจาก AI ทั้งหมด 100% สาธิตการนำ Generative AI มาประยุกต์ใช้กับการพัฒนาเว็บสมัยใหม่)
 # ✨ Glow Serum - AI-Powered Landing Page
 > *"Modern Web Design meets Generative AI. A product landing page with 100% AI-generated assets."*
@@ -17,10 +17,8 @@ This project demonstrates the potential of **Generative AI in Web Development**.
 ## 🛠️ Tools Used
 * **Development:** HTML5, CSS3, JavaScript
 * **Design:** Canva / Figma
-![Uploading image.png…]()
-![Uploading image.png…]()
-![Uploading image.png…]()
-![Uploading image.png…]()
+<img width="1916" height="985" alt="Screenshot 2026-02-05 184013" src="https://github.com/user-attachments/assets/71bbbdbf-e010-4f9f-b1a0-579a6f7f29c0" />
+<img width="1916" height="985" alt="Screenshot 2026-02-05 184013" src="https://github.com/user-attachments/assets/71bbbdbf-e010-4f9f-b1a0-579a6f7f29c0" />
 
 ---
 Created by **Game**
