@@ -18,7 +18,6 @@ This project demonstrates the potential of **Generative AI in Web Development**.
 * **Development:** HTML5, CSS3, JavaScript
 * **Design:** Canva / Figma
 <img width="1916" height="985" alt="Screenshot 2026-02-05 184013" src="https://github.com/user-attachments/assets/71bbbdbf-e010-4f9f-b1a0-579a6f7f29c0" />
-<img width="1916" height="985" alt="Screenshot 2026-02-05 184013" src="https://github.com/user-attachments/assets/71bbbdbf-e010-4f9f-b1a0-579a6f7f29c0" />
 
 ---
 Created by **Game**
