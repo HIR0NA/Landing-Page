@@ -1,4 +1,4 @@
-<img width="1916" height="985" alt="image" src="https://github.com/user-attachments/assets/480e0ef6-a6a2-479f-9f39-e4144ddcd4f3" /><img width="1916" height="985" alt="image" src="https://github.com/user-attachments/assets/480e0ef6-a6a2-479f-9f39-e4144ddcd4f3" /># Landing-Page
+
 A responsive product landing page featuring 100% AI-generated visual assets. Demonstrating the integration of Generative AI in modern web development." (แลนดิ้งเพจแบบ Responsive ที่ใช้รูปภาพจาก AI ทั้งหมด 100% สาธิตการนำ Generative AI มาประยุกต์ใช้กับการพัฒนาเว็บสมัยใหม่)
 # ✨ Glow Serum - AI-Powered Landing Page
 > *"Modern Web Design meets Generative AI. A product landing page with 100% AI-generated assets."*
